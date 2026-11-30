@@ -219,11 +219,40 @@ footer a:hover { color: #fff; }
   border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: var(--surface);
   box-shadow: 0 30px 60px -30px rgba(0,0,0,.3);
 }
-.browser-bar { display: flex; gap: 7px; padding: 14px 18px; border-bottom: 1px solid var(--line); background: #fafaf8; align-items: center; }
-.browser-bar i { width: 11px; height: 11px; border-radius: 50%; background: #e2e0da; }
-.browser-bar small { margin-left: 14px; font-size: 13px; color: var(--muted); }
-.scroll-shot { height: 720px; overflow-y: auto; scrollbar-width: thin; }
-.mock-row { display: grid; grid-template-columns: 1fr 300px; gap: 40px; align-items: start; margin-top: 56px; }
+.browser-bar {
+  display: flex;
+  gap: 7px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--line);
+  background: #fafaf8; align-items: center;
+}
+
+.browser-bar i {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #e2e0da;
+}
+
+.browser-bar small {
+  margin-left: 14px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.scroll-shot {
+  height: 720px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+.mock-row {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 40px;
+  align-items: start; margin-top: 56px;
+}
+
 .phone-frame { border-radius: 40px; border: 10px solid #18181b; overflow: hidden; background: #18181b; box-shadow: 0 30px 60px -30px rgba(0,0,0,.4); }
 .phone-frame .scroll-shot { height: 600px; scrollbar-width: none; }
 .phone-frame .scroll-shot::-webkit-scrollbar { display: none; }
@@ -243,8 +272,8 @@ footer a:hover { color: #fff; }
 .learnings .box p { color: #a3a3a3; }
 
 .next-project { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 56px 0; border-top: 1px solid var(--line); flex-wrap: wrap; }
-.next-project span { font-size: 14px; color: var(--muted); display: block; margin-bottom: 6px; }
-.next-project strong { font-family: var(--display); font-size: clamp(28px, 3vw, 40px); letter-spacing: -0.02em; }
+.next-project > div > span { font-size: 14px; color: var(--muted); display: block; margin-bottom: 6px; }
+.next-project > div > strong { font-family: var(--display); font-size: clamp(28px, 3vw, 40px); letter-spacing: -0.02em; }
 
 /* ---------- Animation ---------- */
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1); }
@@ -278,9 +307,99 @@ footer a:hover { color: #fff; }
   .case-cover.warm img { width: 30%; }
   .case-cover.warm img:nth-child(4) { display: none; }
 }
-.next-project .btn { white-space: nowrap; }
+.next-project .btn { white-space: nowrap; flex: none; }
 @media (max-width: 640px) {
   .logo { font-size: 16px; white-space: nowrap; }
   .nav-cta { font-size: 14px; padding: 8px 14px; white-space: nowrap; }
 }
-@media (max-width: 400px) { .logo-text { display: none; } }
+@media (max-width: 480px) { .logo-text { display: none; } }
+
+/* ================= Sprachumschalter ================= */
+.nav-right { display: flex; align-items: center; gap: 10px; }
+.lang-switch {
+  display: inline-flex; padding: 3px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--surface);
+}
+.lang-switch button {
+  font: inherit; font-size: 13px; font-weight: 600; letter-spacing: .04em;
+  border: 0; background: transparent; color: var(--muted);
+  padding: 6px 11px; border-radius: 999px; cursor: pointer; transition: background .2s, color .2s;
+}
+.lang-switch button:hover { color: var(--ink); }
+.lang-switch button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+
+/* ================= Schwebender Zurück-Button ================= */
+.back-float {
+  position: fixed; left: 24px; bottom: 24px; z-index: 60;
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 12px 20px; border-radius: 999px;
+  background: rgba(19,19,19,.88); color: #fff; font-weight: 600; font-size: 15px;
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 12px 30px -12px rgba(0,0,0,.45);
+  opacity: 0; transform: translateY(16px); pointer-events: none;
+  transition: opacity .3s ease, transform .3s ease, background .2s;
+}
+.back-float.show { opacity: 1; transform: none; pointer-events: auto; }
+.back-float:hover { background: var(--ink); }
+@media (max-width: 640px) { .back-float { left: 16px; bottom: 16px; padding: 10px 16px; font-size: 14px; } }
+
+/* ================= Intro-Animation (Startseite) ================= */
+.intro { display: none; }
+.has-intro .intro {
+  position: fixed; inset: 0; z-index: 200; background: #111;
+  display: grid; place-items: center; color: #fff;
+  transition: transform 1s cubic-bezier(.76,0,.24,1);
+}
+.intro.out { transform: translateY(-100%); }
+.intro-inner { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.intro-mark {
+  width: 72px; height: 72px; border-radius: 20px; background: #fff; color: #111;
+  display: grid; place-items: center; font-family: var(--display); font-weight: 700; font-size: 26px;
+  transform: scale(.4) rotate(-12deg); opacity: 0;
+  animation: introMark .8s cubic-bezier(.2,.9,.3,1.3) .1s forwards;
+}
+.intro-name, .intro-role { overflow: hidden; display: block; }
+.intro-name > span, .intro-role > span { display: block; transform: translateY(110%); }
+.intro-name > span { font-family: var(--display); font-size: clamp(28px, 5vw, 44px); font-weight: 700; letter-spacing: -0.02em; animation: introUp .8s cubic-bezier(.2,.8,.2,1) .45s forwards; }
+.intro-role > span { font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: #9a9a9a; animation: introUp .8s cubic-bezier(.2,.8,.2,1) .65s forwards; }
+.intro-bar { width: 160px; height: 2px; background: #2a2a2a; border-radius: 2px; overflow: hidden; margin-top: 18px; }
+.intro-bar i { display: block; height: 100%; width: 100%; background: var(--accent); transform: scaleX(0); transform-origin: left; animation: introBar 1.3s cubic-bezier(.6,0,.2,1) .5s forwards; }
+@keyframes introMark { to { transform: none; opacity: 1; } }
+@keyframes introUp { to { transform: none; } }
+@keyframes introBar { to { transform: scaleX(1); } }
+
+/* ================= Hero-Animation ================= */
+.hero { position: relative; overflow: hidden; }
+.hero .container { position: relative; z-index: 1; }
+.hero-bg { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+.hero-bg span {
+  position: absolute; border-radius: 50%; filter: blur(70px); opacity: .55;
+  transition: translate .6s ease-out;
+  translate: calc(var(--mx, 0) * var(--d)) calc(var(--my, 0) * var(--d));
+}
+.hero-bg span:nth-child(1) { --d: 30px; width: 420px; height: 420px; right: -60px; top: -80px; background: #ffb199; animation: blob1 16s ease-in-out infinite alternate; }
+.hero-bg span:nth-child(2) { --d: -40px; width: 340px; height: 340px; right: 22%; top: 30%; background: #c9b8ff; animation: blob2 19s ease-in-out infinite alternate; }
+.hero-bg span:nth-child(3) { --d: 20px; width: 300px; height: 300px; right: 2%; bottom: -60px; background: #ffd9a8; animation: blob3 22s ease-in-out infinite alternate; }
+@keyframes blob1 { to { transform: translate(-80px, 60px) scale(1.15); } }
+@keyframes blob2 { to { transform: translate(60px, -50px) scale(.9); } }
+@keyframes blob3 { to { transform: translate(-50px, -70px) scale(1.1); } }
+
+.hero-title .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
+.hero-title .w > span { display: inline-block; transform: translateY(105%); transition: transform .9s cubic-bezier(.2,.8,.2,1); transition-delay: calc(var(--i) * 55ms); }
+.hero-title.in .w > span { transform: none; }
+.hero-title em {
+  background: linear-gradient(var(--accent-soft), var(--accent-soft)) no-repeat 0 90% / 100% 30%;
+  transition: background-size .8s ease .7s;
+}
+.hero-title.pre em { background-size: 0% 30%; }
+
+@media (prefers-reduced-motion: reduce) {
+  .has-intro .intro { display: none; }
+  .hero-bg span { animation: none; }
+}
+@media (max-width: 640px) {
+  .hero-bg span { filter: blur(50px); opacity: .45; }
+  .hero-bg span:nth-child(1) { width: 260px; height: 260px; }
+  .hero-bg span:nth-child(2) { width: 200px; height: 200px; right: 0; top: 45%; }
+  .hero-bg span:nth-child(3) { display: none; }
+}
