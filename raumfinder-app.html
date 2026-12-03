@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Raumfinder App – Mobile App · Volodymyr Manko</title>
+<meta content="UX/UI Case Study: Raumfinder App, eine Mobile App für die Wohnungssuche in Deutschland." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Inter+Tight:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<style>:root{ --accent:#2563eb; --accent-soft:#dbeafe; }</style>
+</head>
+<body>
+<nav class="nav">
+<div class="container">
+<a class="logo" href="index.html"><span class="logo-mark">VM</span><span class="logo-text">Volodymyr Manko</span></a>
+<div class="nav-links">
+<a data-i18n="t0" href="index.html#projekte">Projekte</a>
+<a data-i18n="t1" href="index.html#ueber-mich">Über mich</a>
+<a data-i18n="t2" href="index.html#kontakt">Kontakt</a>
+</div>
+<div class="nav-right">
+<div aria-label="Sprache / Language" class="lang-switch" role="group">
+<button aria-pressed="true" data-lang-btn="de" type="button">DE</button>
+<button aria-pressed="false" data-lang-btn="en" type="button">EN</button>
+</div>
+<a class="nav-cta" data-i18n="t3" href="index.html#kontakt">Kontakt aufnehmen</a>
+</div>
+</div>
+</nav>
+<a aria-label="Alle Projekte" class="back-float" data-i18n="t47" href="index.html#projekte">← Alle Projekte</a>
+<main>
+<header class="case-hero">
+<div class="container">
+<a class="back" data-i18n="t47" href="index.html#projekte">← Alle Projekte</a>
+<span class="eyebrow">02 · Mobile App · UX/UI Case Study</span>
+<h1 data-i18n="t93">Raumfinder App – dein neues Zuhause, ohne Bewerbungsstress.</h1>
+<p class="lead" data-i18n="t94">Eine Mobile App für Wohnungssuchende in Deutschland: ein Profil für alle Bewerbungen, passende Treffer in Echtzeit und Besichtigungen mit einem Tipp.</p>
+<div class="facts">
+<div><span data-i18n="t50">Rolle</span><strong>UX/UI Design</strong></div>
+<div><span data-i18n="t51">Umfang</span><strong>23 Screens · 6 Flows</strong></div>
+<div><span>Tools</span><strong>Figma · Claude</strong></div>
+<div><span data-i18n="t81">Ergebnis</span><strong data-i18n="t95">Prototyp + Styleguide</strong></div>
+</div>
+</div>
+</header>
+<div class="container reveal">
+<div class="case-cover blue">
+<img alt="Willkommen-Screen" class="phone-shot" src="img/rfm-willkommen.jpg"/>
+<img alt="Startscreen" class="phone-shot" src="img/rfm-start.jpg"/>
+<img alt="Bewerbung" class="phone-shot" src="img/rfm-bewerben.jpg"/>
+<img alt="Besichtigung buchen" class="phone-shot" src="img/rfm-besichtigung.jpg"/>
+</div>
+</div>
+<section class="case-section">
+<div class="container">
+<span class="eyebrow" data-i18n="t54">Ausgangslage</span>
+<h2 data-i18n="t96" style="margin-top:16px;max-width:860px">Auf eine Wohnung kommen Dutzende Bewerbungen – und jede kostet Zeit und Nerven.</h2>
+<div class="cols-3">
+<div class="box reveal"><div class="bar"></div><h3 data-i18n="t56">Das Problem</h3><p data-i18n="t97">Mieter füllen für jede Wohnung dieselben Formulare aus, laden Dokumente immer wieder hoch und hören danach oft nichts mehr. Kosten sind unklar, Termine werden per E-Mail hin und her abgestimmt.</p></div>
+<div class="box reveal"><div class="bar"></div><h3 data-i18n="t58">Das Ziel</h3><p data-i18n="t98">Ein Mieterprofil, das einmal angelegt und bei jeder Bewerbung automatisch mitgeschickt wird. Dazu nur passende Treffer, transparente Kosten und ein klarer Status für jede Bewerbung.</p></div>
+<div class="box reveal"><div class="bar"></div><h3 data-i18n="t60">Die Zielgruppe</h3><p data-i18n="t99">Menschen, die in deutschen Großstädten eine Mietwohnung suchen – oft unter Zeitdruck und unterwegs am Smartphone. Vermieter nutzen die App in einem eigenen, sekundären Modus.</p></div>
+</div>
+</div>
+</section>
+<section class="case-section">
+<div class="container">
+<span class="eyebrow" data-i18n="t62">Prozess</span>
+<h2 data-i18n="t100" style="margin-top:16px">Vom Suchprofil bis zum Mietvertrag</h2>
+<p class="lead" data-i18n="t101">Die App ist der mobile Teil der Raumfinder-Plattform. Ich habe die gesamte Mieterreise in sechs Bereiche gegliedert und jeden Bereich als eigenen Flow gestaltet.</p>
+<div class="cols-4">
+<div class="box reveal"><div class="step-num">01</div><h3>User Journey</h3><p data-i18n="t102">Die Reise eines Mieters in sechs Flows: Onboarding, Suche, Bewerbung, Merken, Profil und Vermieter-Modus.</p></div>
+<div class="box reveal"><div class="step-num">02</div><h3 data-i18n="t103">Suchprofil &amp; Matching</h3><p data-i18n="t104">Ort, Budget, Zimmer und Pendelzeit werden einmal abgefragt – daraus entsteht ein Match-Wert für jede Wohnung.</p></div>
+<div class="box reveal"><div class="step-num">03</div><h3 data-i18n="t105">UI-Design</h3><p data-i18n="t106">23 Screens mit realistischen Inhalten, Status-Zuständen und klaren Hauptaktionen am unteren Bildschirmrand.</p></div>
+<div class="box reveal"><div class="step-num">04</div><h3 data-i18n="t20">Designsystem</h3><p data-i18n="t107">Farben, Text Styles und Komponenten als Figma-Styles – identisch mit der Raumfinder Web-Plattform.</p></div>
+</div>
+</div>
+</section>
+<section class="case-section">
+<div class="container">
+<span class="eyebrow" data-i18n="t108">A · Onboarding &amp; Suchprofil</span>
+<h2 data-i18n="t109" style="margin-top:16px">In drei Schritten zu passenden Treffern</h2>
+<p class="lead" data-i18n="t110">Statt einer leeren Suche fragt die App zuerst, was wirklich zählt: Bezirke, Pendelzeit zur Arbeit, Warmmiete und Ausstattung. Ein Preis-Histogramm zeigt direkt, wie realistisch das Budget ist.</p>
+<div class="phones three">
+<figure class="reveal"><img alt="Willkommen" class="phone-shot" src="img/rfm-willkommen.jpg"/><figcaption data-i18n="t111">Willkommen</figcaption></figure>
+<figure class="reveal"><img alt="Suchprofil Ort" class="phone-shot" src="img/rfm-ort.jpg"/><figcaption data-i18n="t112">Suchprofil · Ort</figcaption></figure>
+<figure class="reveal"><img alt="Suchprofil Budget" class="phone-shot" src="img/rfm-budget.jpg"/><figcaption data-i18n="t113">Suchprofil · Budget</figcaption></figure>
+</div>
+</div>
+</section>
+<section class="case-section">
+<div class="container">
+<span class="eyebrow" data-i18n="t114">B · Suchen &amp; Entdecken</span>
+<h2 data-i18n="t115" style="margin-top:16px">Liste, Karte und ein persönlicher Start</h2>
+<p class="lead" data-i18n="t116">Der Start zeigt neue Treffer, den Stand der Bewerbungen und den nächsten Termin. Gesucht wird wahlweise in der Liste oder auf der Karte – jede Wohnung trägt ihren Match-Wert.</p>
+<div class="phones">
+<figure class="reveal"><img alt="Start" class="phone-shot" src="img/rfm-start.jpg"/><figcaption data-i18n="t117">Start</figcaption></figure>
+<figure class="reveal"><img alt="Suche Liste" class="phone-shot" src="img/rfm-liste.jpg"/><figcaption data-i18n="t118">Suche · Liste</figcaption></figure>
+<figure class="reveal"><img alt="Suche Karte" class="phone-shot" src="img/rfm-karte.jpg"/><figcaption data-i18n="t119">Suche · Karte</figcaption></figure>
+<figure class="reveal"><img alt="Filter" class="phone-shot" src="img/rfm-filter.jpg"/><figcaption>Filter</figcaption></figure>
+</div>
+<div class="feature reveal" style="grid-template-columns:340px 1fr">
+<div>
+<div class="phone-frame"><div class="scroll-shot"><img alt="Komplettes Exposé" src="img/rfm-expose.jpg"/></div></div>
+<p class="hint" data-i18n="t120">↕ Im Bildschirm scrollen</p>
+</div>
+<div>
+<span class="eyebrow" data-i18n="t121">Exposé</span>
+<h3 data-i18n="t122">Alles, was vor der Bewerbung zählt</h3>
+<p data-i18n="t123">Das Exposé beantwortet die wichtigsten Fragen auf einen Blick: Was kostet die Wohnung wirklich, passt sie zu mir und wie komme ich zur Arbeit?</p>
+<ul class="checks">
+<li data-i18n="t124">Match-Wert mit Begründung – auch was nicht passt</li>
+<li data-i18n="t125">Warmmiete, Nebenkosten und Kaution transparent aufgeschlüsselt</li>
+<li data-i18n="t126">Lage mit persönlichem Arbeitsweg</li>
+<li data-i18n="t127">Verifizierte Anbieter und Hinweis auf die Nachfrage</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="case-section">
+<div class="container">
+<span class="eyebrow" data-i18n="t128">C · Bewerben &amp; Besichtigen</span>
+<h2 data-i18n="t129" style="margin-top:16px">Bewerben mit einem Tipp – und immer wissen, wo man steht</h2>
+<p class="lead" data-i18n="t130">Das Mieterprofil mit allen Dokumenten wird automatisch mitgeschickt. Danach zeigt eine Zeitleiste jeden Schritt bis zur Zusage, und Besichtigungstermine werden direkt in der App gebucht.</p>
+<div class="phones">
+<figure class="reveal"><img alt="Bewerbung" class="phone-shot" src="img/rfm-bewerben.jpg"/><figcaption data-i18n="t131">Bewerbung</figcaption></figure>
+<figure class="reveal"><img alt="Bewerbung gesendet" class="phone-shot" src="img/rfm-gesendet.jpg"/><figcaption data-i18n="t132">Bewerbung gesendet</figcaption></figure>
+<figure class="reveal"><img alt="Bewerbungen" class="phone-shot" src="img/rfm-bewerbungen.jpg"/><figcaption data-i18n="t133">Meine Bewerbungen</figcaption></figure>
+<figure class="reveal"><img alt="Besichtigung buchen" class="phone-shot" src="img/rfm-besichtigung.jpg"/><figcaption data-i18n="t134">Besichtigung buchen</figcaption></figure>
+</div>
+</div>
+</section>
+<section class="case-section">
+<div class="container">
+<span class="eyebrow" data-i18n="t135">D · E · Merken, Kommunizieren &amp; Profil</span>
+<h2 data-i18n="t136" style="margin-top:16px">Dranbleiben, ohne ständig zu suchen</h2>
+<p class="lead" data-i18n="t137">Suchaufträge melden neue Treffer per Push, der Chat bündelt Einladungen und Antworten, und das Mieterprofil zeigt, was noch fehlt, um häufiger eingeladen zu werden.</p>
+<div class="phones">
+<figure class="reveal"><img alt="Suchaufträge" class="phone-shot" src="img/rfm-suchauftraege.jpg"/><figcaption data-i18n="t138">Suchaufträge</figcaption></figure>
+<figure class="reveal"><img alt="Chat" class="phone-shot" src="img/rfm-chat.jpg"/><figcaption data-i18n="t139">Chat mit Anbieter</figcaption></figure>
+<figure class="reveal"><img alt="Mieterprofil" class="phone-shot" src="img/rfm-profil.jpg"/><figcaption data-i18n="t140">Mieterprofil</figcaption></figure>
+<figure class="reveal"><img alt="Push-Benachrichtigung" class="phone-shot" src="img/rfm-push.jpg"/><figcaption data-i18n="t141">Push · Neue Wohnung</figcaption></figure>
+</div>
+</div>
+</section>
+<section class="case-section">
+<div class="container">
+<div class="feature reverse reveal">
+<div class="phones two">
+<figure><img alt="Vermieter Übersicht" class="phone-shot" src="img/rfm-vermieter.jpg"/><figcaption data-i18n="t142">Vermieter · Übersicht</figcaption></figure>
+<figure><img alt="Vermieter Bewerber" class="phone-shot" src="img/rfm-bewerber.jpg"/><figcaption data-i18n="t143">Vermieter · Bewerber</figcaption></figure>
+</div>
+<div>
+<span class="eyebrow" data-i18n="t144">F · Vermieter-Modus</span>
+<h3 data-i18n="t145">Die andere Seite – fair und übersichtlich</h3>
+<p data-i18n="t146">Vermieter wechseln in einen eigenen Modus. Dort sehen sie ihre Inserate, neue Bewerbungen und Termine – und können Bewerber nach Passung sortieren.</p>
+<ul class="checks">
+<li data-i18n="t147">Kennzahlen zu Inseraten, Bewerbungen und Antwortzeit</li>
+<li data-i18n="t148">Bewerber nach Passung sortiert, mit Einkommen und SCHUFA-Status</li>
+<li data-i18n="t149">„Faire Vorauswahl“: Namen und Fotos bis zur Einladung ausblenden</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="case-section">
+<div class="container">
+<span class="eyebrow" data-i18n="t20">Designsystem</span>
+<h2 data-i18n="t150" style="margin-top:16px">Ein Designsystem für App und Web</h2>
+<p class="lead" data-i18n="t151">Die App nutzt dasselbe Designsystem wie die Raumfinder Web-Plattform: 19 Farbtöne und 12 Text Styles, alle als Figma-Styles angelegt, dazu ein 4-px-Raster und weiche Rundungen.</p>
+<div class="cols-3" style="grid-template-columns:1.3fr 1fr">
+<div class="box reveal">
+<h3 data-i18n="t152">Farben</h3>
+<div class="palette">
+<div class="swatch"><div style="background:#0F172A"></div><strong>Slate 900</strong><span>#0F172A</span></div>
+<div class="swatch"><div style="background:#2563EB"></div><strong>Blue 600</strong><span>#2563EB</span></div>
+<div class="swatch"><div style="background:#059669"></div><strong>Emerald 600</strong><span>#059669</span></div>
+<div class="swatch"><div style="background:#D97706"></div><strong>Amber 600</strong><span>#D97706</span></div>
+<div class="swatch"><div style="background:#EF4444"></div><strong>Red 500</strong><span>#EF4444</span></div>
+<div class="swatch"><div style="background:#F8FAFC"></div><strong>Slate 50</strong><span>#F8FAFC</span></div>
+</div>
+</div>
+<div class="box reveal">
+<h3 data-i18n="t153">Typografie</h3>
+<div class="type-sample" style="font-family:'Plus Jakarta Sans',var(--display)">Aa</div>
+<strong>Plus Jakarta Sans</strong>
+<p data-i18n="t154">5 Schnitte · 12 Text Styles · gut lesbar auf kleinen Displays</p>
+</div>
+</div>
+</div>
+</section>
+<section class="case-section">
+<div class="container">
+<div class="learnings reveal">
+<span class="eyebrow" data-i18n="t81">Ergebnis</span>
+<h2 data-i18n="t82" style="margin:16px 0 0">Was ich mitnehme</h2>
+<p class="lead" data-i18n="t155" style="margin-top:20px">23 Screens in sechs Flows – vom ersten Öffnen der App bis zur Zusage für die neue Wohnung.</p>
+<div class="cols-3">
+<div class="box"><h3 data-i18n="t156">Einmal eingeben reicht</h3><p data-i18n="t157">Ein wiederverwendbares Mieterprofil spart Nutzern die meiste Zeit und macht Bewerbungen für Vermieter vergleichbar.</p></div>
+<div class="box"><h3 data-i18n="t158">Transparenz schafft Vertrauen</h3><p data-i18n="t159">Aufgeschlüsselte Kosten, ein begründeter Match-Wert und ein sichtbarer Bewerbungsstatus nehmen Unsicherheit.</p></div>
+<div class="box"><h3 data-i18n="t160">Ein System, zwei Plattformen</h3><p data-i18n="t161">Ein gemeinsames Designsystem macht App und Web zu einem Produkt und beschleunigt jeden neuen Screen.</p></div>
+</div>
+<div class="hero-actions">
+<a class="btn btn-primary" data-i18n="t90" href="https://www.figma.com/design/tkW3rNfbm4TXJEbQOtUX2w/Mobile-App-Apartments-Vova?node-id=0-1" rel="noopener" style="background:#fff;color:#131313" target="_blank">In Figma ansehen <span class="arrow">↗</span></a>
+</div>
+</div>
+</div>
+</section>
+<div class="container">
+<a class="next-project" href="raumfinder.html">
+<div><span data-i18n="t91">Nächstes Projekt</span><strong data-i18n="t162">Raumfinder – Web-Plattform</strong></div>
+<span class="btn btn-ghost" data-i18n="t92">Ansehen <span class="arrow">→</span></span>
+</a>
+</div>
+</main>
+<footer>
+<div class="container">
+<span>© <span data-year="">2026</span> Volodymyr Manko</span>
+<a href="mailto:moroz198385.2@gmail.com">moroz198385.2@gmail.com</a>
+</div>
+</footer>
+
+
+<script src="i18n.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

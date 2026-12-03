@@ -1417,3 +1417,93 @@ footer a:hover {
     display: none;
   }
 }
+
+/* ================= Raumfinder App ================= */
+.phone-shot {
+  border-radius: 34px;
+  border: 1px solid var(--line);
+  box-shadow: 0 24px 48px -24px rgba(15, 23, 42, .35);
+}
+
+.phones .phone-shot {
+  filter: none;
+}
+
+.phones.three {
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 900px;
+}
+
+.phones.two {
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 0;
+}
+
+.case-cover.blue {
+  background: linear-gradient(160deg, #dbeafe, #eff6ff 55%, #f8fafc);
+  padding: 64px 24px;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.case-cover.blue img {
+  width: 22%;
+  max-width: 250px;
+}
+
+.case-cover.blue img:nth-child(even) {
+  transform: translateY(40px);
+}
+
+.v-app {
+  background: linear-gradient(160deg, #dbeafe, #eff6ff);
+}
+
+.v-app img {
+  width: 28%;
+  max-width: 180px;
+  margin: 0 -8px;
+  border-radius: 22px;
+  box-shadow: 0 20px 40px -20px rgba(15, 23, 42, .45);
+  filter: none;
+}
+
+@media (max-width: 960px) {
+  .phones.three {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+
+  .feature[style] {
+    grid-template-columns: 1fr !important;
+  }
+
+  .feature .phone-frame {
+    max-width: 320px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .phones.three {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .phone-shot {
+    border-radius: 22px;
+  }
+
+  .case-cover.blue {
+    gap: 10px;
+    padding: 40px 12px;
+  }
+
+  .case-cover.blue img {
+    width: 30%;
+  }
+
+  .case-cover.blue img:nth-child(4) {
+    display: none;
+  }
+}

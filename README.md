@@ -8,12 +8,12 @@ UX/UI-Portfolio mit drei Case Studies aus meiner Weiterbildung an der Deutschen 
 | Nr. | Projekt | Typ | Beschreibung |
 |---|---|---|---|
 | 01 | **MietKlar** | Landing Page | Marketing-Seite einer Mietplattform, die Mieter zum Download der App führt (Desktop + Mobile) |
-| 02 | **Mietraum** | Mobile App | App für Wohnungssuchende: Suche, Filter, Exposé, Chat und Besichtigungstermine (22 Screens) |
-| 03 | **Raumfinder** | Web-Plattform | SaaS-Plattform für private Vermieter: vom Inserat bis zum Mietvertrag, DSGVO-konform (18 Screens) |
+| 02 | **Raumfinder App** | Mobile App | App für Wohnungssuchende: Suchprofil mit Matching, ein Profil für alle Bewerbungen, Besichtigungen und Vermieter-Modus (23 Screens) |
+| 03 | **Raumfinder Web** | Web-Plattform | SaaS-Plattform für private Vermieter: vom Inserat bis zum Mietvertrag, DSGVO-konform (18 Screens) |
 
 ## Aufbau
 - `index.html` – Startseite: Einleitung, Projekte, Über mich, Kontakt
-- `mietklar.html`, `mietraum.html`, `raumfinder.html` – Case Studies
+- `mietklar.html`, `raumfinder-app.html`, `raumfinder.html` – Case Studies
 - `style.css`, `script.js` – Gestaltung und Animationen
 - `img/` – Screenshots aus Figma
 
