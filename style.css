@@ -1507,3 +1507,18 @@ footer a:hover {
     display: none;
   }
 }
+
+/* ================= Raumfinder Landing ================= */
+.case-cover.light {
+  background: #eef4ff;
+  border: 1px solid var(--line);
+}
+
+.feature-img.light {
+  background: #eef4ff;
+  padding: 20px;
+}
+
+.v-landing {
+  background: #eef4ff;
+}
